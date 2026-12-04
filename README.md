@@ -2,7 +2,7 @@
 
 ### I build SaaS that scales, and run the companies that ship it.
 
-**15+ years** shipping production software, from Drupal core contributor to AI-native engineering.
+**14+ years** shipping production software, from Drupal contributor to AI-native engineering.
 
 - 🏢 **CTO & co-manager** at [SaaS Production](https://www.saas-production.com): cloud software house for high-volume-data SaaS
 - 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
@@ -26,6 +26,6 @@ I run it: Indian spices imported directly and sold online. I built the whole pla
 
 **Stack I ship with:** PHP · Symfony · API Platform · Drupal · Sylius · Go · Next.js · AWS · Docker · AI pipelines (Whisper, RAG, agents)
 
-**Merged into:** Drupal Core · Symfony · API Platform · PrestaShop · Sylius · 13 years of open source · **235k** people reached on Stack Overflow
+**Open source:** code merged into API Platform, PrestaShop, Symfony and Sylius · 800+ comments on Drupal.org · **235k** people reached on Stack Overflow
 
 → [My story](https://renrhaf.fr) · [Work with Uncia](https://www.uncia.fr) · [LinkedIn](https://www.linkedin.com/in/renrhaf/) · [Drupal.org](https://www.drupal.org/u/renrhaf) · [Stack Overflow](https://stackoverflow.com/users/1756667/renrhaf)
