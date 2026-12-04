@@ -1,6 +1,6 @@
 # Quentin Fahrner
 
-### I build SaaS that scales — then I own the businesses around them.
+### I build SaaS that scales — and run the companies that ship it.
 
 **×80** growth scaled without disruption · **14** microservices carved out of a legacy monolith · up to **$1.2M ARR**
 
