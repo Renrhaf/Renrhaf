@@ -1,12 +1,16 @@
-### Hi there 👋
+# Quentin Fahrner
 
-💻 I'm a software engineer with 15+ years of experience on the full IT spectrum : Architecture & Cloud, DevOps, IaC, AI pipelines, Full-Stack development, system & database administration. Available for hire as a consultant, contact me on https://www.saas-production.com or https://www.uncia.fr
+### I build SaaS that scales — then I own the businesses around them.
 
-ℹ️ Contributor to Drupal open source modules.  
-🗺️ Experienced Local Guide on Google Maps.  
-📍 Currently living in Wittisheim, France
+**×80** growth scaled without disruption · **14** microservices carved out of a legacy monolith · up to **$1.2M ARR**
 
-Find me on :
-- [LinkedIn](https://www.linkedin.com/in/renrhaf/)
-- [Drupal.org](https://www.drupal.org/u/renrhaf)
-- [StackOverflow](https://stackoverflow.com/users/1756667/renrhaf)
+- 🏢 **CTO & co-manager** at [SaaS Production](https://www.saas-production.com) — cloud software house for high-volume-data SaaS
+- 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
+- 🌳 **Holding & investments** at Banyan Tree
+- 🛍️ **Building the platform** behind Table Indienne (Sylius e-commerce + POS)
+
+**Stack I ship with:** PHP · Symfony · API Platform · Drupal · Sylius · Go · Next.js · AWS · Docker · AI pipelines (Whisper, RAG, agents)
+
+**Merged into:** Drupal Core · Symfony · API Platform · PrestaShop · Sylius — 13 years of open source · **235k** people reached on Stack Overflow
+
+→ [My story](https://renrhaf.fr) · [Work with Uncia](https://www.uncia.fr) · [LinkedIn](https://www.linkedin.com/in/renrhaf/) · [Drupal.org](https://www.drupal.org/u/renrhaf) · [Stack Overflow](https://stackoverflow.com/users/1756667/renrhaf)
