@@ -10,7 +10,7 @@
 
 ### 🩺 Flagship HealthTech: [Askara](https://www.askara.ai)
 
-Real-time audio streaming and AI transcription for healthcare consultations. I work on it as fullstack developer and DevOps.
+Real-time audio streaming and AI transcription for healthcare consultations. I have been its core engineer since January 2025: backend, frontend and infrastructure.
 
 **×80 growth supported without disruption** · WhisperX transcription on AWS GPU · **ISO 27001** certified & **HDS** compliant
 
