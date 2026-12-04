@@ -7,7 +7,12 @@
 - 🏢 **CTO & co-manager** at [SaaS Production](https://www.saas-production.com): cloud software house for high-volume-data SaaS
 - 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
 - 🌳 **Holding & investments** at Banyan Tree
-- 🛍️ **Building the platform** behind Table Indienne (Sylius e-commerce + POS)
+
+### 🛍️ Flagship e-commerce: [Table Indienne](https://www.table-indienne.fr)
+
+Indian spices imported directly and sold online. I built the whole platform from scratch.
+
+**10k+ monthly visitors** · **Symfony 8 · Sylius 2 · PHP 8.4** · **~150k lines of PHP, 500+ test files** (PHPUnit & Behat) · 5 languages · in-store POS as a PWA · Meilisearch · Stripe & PayPal · invoicing & refunds · every merge to `main` ships to production
 
 **Stack I ship with:** PHP · Symfony · API Platform · Drupal · Sylius · Go · Next.js · AWS · Docker · AI pipelines (Whisper, RAG, agents)
 
