@@ -2,7 +2,7 @@
 
 ### I build SaaS that scales, and run the companies that ship it.
 
-**14** microservices carved out of a legacy monolith · **15+** years shipping production software
+**15+ years** shipping production software, from Drupal core contributor to AI-native engineering.
 
 - 🏢 **CTO & co-manager** at [SaaS Production](https://www.saas-production.com): cloud software house for high-volume-data SaaS
 - 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
