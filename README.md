@@ -6,7 +6,7 @@
 
 - 🏢 **CTO & co-manager** at [SaaS Production](https://www.saas-production.com): cloud software house for high-volume-data SaaS
 - 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
-- 🌳 **Holding & investments** at Banyan Tree
+- 🌳 **President** at Banyan Tree: I support other business owners with the administrative side of running their structure
 
 ### ⚡ AI-native delivery
 
