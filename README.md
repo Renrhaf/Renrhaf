@@ -8,6 +8,10 @@
 - 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
 - 🌳 **Holding & investments** at Banyan Tree
 
+### ⚡ AI-native delivery
+
+**35k+ contributions in the last 12 months**: 25k commits, 9k pull requests and 1k reviews across 6 company organisations. I orchestrate AI coding agents, and everything still ships through pull requests, review and CI.
+
 ### 🩺 Flagship HealthTech: [Askara](https://www.askara.ai)
 
 Real-time audio streaming and AI transcription for healthcare consultations. I wrote the large majority of its backend and have been its core engineer since January 2025 (backend, frontend, infrastructure).
