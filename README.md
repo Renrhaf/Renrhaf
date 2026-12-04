@@ -20,7 +20,7 @@ Real-time audio streaming and AI transcription for healthcare consultations. I w
 
 ### 🛍️ Flagship e-commerce: [Table Indienne](https://www.table-indienne.fr)
 
-Indian spices imported directly and sold online. I built the whole platform from scratch.
+I run it: Indian spices imported directly and sold online. I built the whole platform from scratch.
 
 **10k+ monthly visitors** · **Symfony 8 · Sylius 2 · PHP 8.4** · **~150k lines of PHP, 500+ test files** (PHPUnit & Behat) · 5 languages · in-store POS as a PWA · Meilisearch · Stripe & PayPal · invoicing & refunds · every merge to `main` ships to production
 
