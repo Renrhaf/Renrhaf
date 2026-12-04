@@ -2,7 +2,7 @@
 
 ### I build SaaS that scales, and run the companies that ship it.
 
-**14** microservices carved out of a legacy monolith · up to **$1.2M ARR** · **15+** years shipping production software
+**14** microservices carved out of a legacy monolith · **15+** years shipping production software
 
 - 🏢 **CTO & co-manager** at [SaaS Production](https://www.saas-production.com): cloud software house for high-volume-data SaaS
 - 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
