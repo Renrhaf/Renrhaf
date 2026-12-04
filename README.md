@@ -10,7 +10,7 @@
 
 ### ⚡ AI-native delivery
 
-**35k+ contributions in the last 12 months**: 25k commits, 9k pull requests and 1k reviews across 6 company organisations. I orchestrate AI coding agents, and everything still ships through pull requests, review and CI.
+**35k+ contributions in the last 12 months**: 25k commits, 9k pull requests and 1k reviews across 6 company organisations. I orchestrate AI coding agents under rules: human review of every pull request, blocking CI, and never production data in my tools.
 
 ### 🩺 Flagship HealthTech: [Askara](https://www.askara.ai)
 
