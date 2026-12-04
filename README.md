@@ -2,11 +2,17 @@
 
 ### I build SaaS that scales, and run the companies that ship it.
 
-**×80** growth scaled without disruption · **14** microservices carved out of a legacy monolith · up to **$1.2M ARR**
+**14** microservices carved out of a legacy monolith · up to **$1.2M ARR** · **15+** years shipping production software
 
 - 🏢 **CTO & co-manager** at [SaaS Production](https://www.saas-production.com): cloud software house for high-volume-data SaaS
 - 🧭 **Architecture & technical leadership** at [Uncia](https://www.uncia.fr)
 - 🌳 **Holding & investments** at Banyan Tree
+
+### 🩺 Flagship HealthTech: [Askara](https://www.askara.ai)
+
+Real-time audio streaming and AI transcription for healthcare consultations. I work on it as fullstack developer and DevOps.
+
+**×80 growth supported without disruption** · WhisperX transcription on AWS GPU · **ISO 27001** certified & **HDS** compliant
 
 ### 🛍️ Flagship e-commerce: [Table Indienne](https://www.table-indienne.fr)
 
